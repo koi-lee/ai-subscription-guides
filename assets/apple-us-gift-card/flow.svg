@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Apple 电子礼品卡购买与兑换流程</title>
+  <desc id="desc">先确认地区和用途，再选择电子邮件配送，核对金额和邮箱，填写真实付款资料，等待礼品卡邮件，确认账号后兑换，最后检查余额。原创操作示意，非官方界面。</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#62756b" stroke-width="1.5"/></marker></defs>
+  <rect width="720" height="1080" rx="24" fill="#f4f7f3"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif">
+    <text x="48" y="58" font-size="28" font-weight="700" fill="#193d30">购买 → 收卡 → 兑换 → 查余额</text>
+    <text x="48" y="90" font-size="17" fill="#496455">原创流程示意 · 具体入口以 Apple 当前页面为准</text>
+    <g fill="#fff" stroke="#cbd9cf"><rect x="48" y="120" width="624" height="102" rx="14"/><rect x="48" y="250" width="624" height="102" rx="14"/><rect x="48" y="380" width="624" height="102" rx="14"/><rect x="48" y="510" width="624" height="102" rx="14"/><rect x="48" y="640" width="624" height="102" rx="14"/><rect x="48" y="770" width="624" height="102" rx="14"/><rect x="48" y="900" width="624" height="102" rx="14"/></g>
+    <g fill="#193d30" font-size="24" font-weight="600"><text x="72" y="159">01　先确认地区和用途</text><text x="72" y="289">02　选择 Email 电子邮件配送</text><text x="72" y="419">03　核对金额、数量、收件邮箱</text><text x="72" y="549">04　填写真实付款与账单资料</text><text x="72" y="679">05　等待礼品卡邮件送达</text><text x="72" y="809">06　确认账号后再兑换</text><text x="72" y="939">07　检查正确账号的余额</text></g>
+    <g fill="#496455" font-size="20"><text x="72" y="195">先查目标服务的实际付款渠道，再决定买卡</text><text x="72" y="325">Mail 是实体卡邮寄，购买前区分清楚</text><text x="72" y="455">邮箱逐字检查；提交前修正错误</text><text x="72" y="585">符合商店要求，并与发卡行记录一致</text><text x="72" y="715">订单提交和银行通知，不等于已经收卡</text><text x="72" y="845">App Store → 账号 → 兑换代码</text><text x="72" y="975">余额增加才算充值完成；订阅需另行确认</text></g>
+    <g stroke="#62756b" stroke-width="2" marker-end="url(#arrow)"><path d="M360 226V240"/><path d="M360 356V370"/><path d="M360 486V500"/><path d="M360 616V630"/><path d="M360 746V760"/><path d="M360 876V890"/></g>
+    <text x="48" y="1044" font-size="16" fill="#496455">Koi Lee · ai-subscription-guides · CC BY 4.0</text>
+  </g>
+</svg>
